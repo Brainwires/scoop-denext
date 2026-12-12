@@ -1,16 +1,16 @@
 {
-  "version": "4.27.0",
+  "version": "4.28.0",
   "description": "Write-once framework for Deno: web, iOS, Android and desktop from one app",
   "homepage": "https://denext.dev",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Brainwires/denext/releases/download/v4.27.0/denext-x86_64-pc-windows-msvc.zip",
-      "hash": "16ebf2f49f70851d8d8fe2c4b5495d2c7b97b1e285fb3a058188e703b8919527"
+      "url": "https://github.com/Brainwires/denext/releases/download/v4.28.0/denext-x86_64-pc-windows-msvc.zip",
+      "hash": "54efaba58a38042439aeede4762820d7cc4682fc88d6c5e2d29ee737d60f5ee1"
     },
     "arm64": {
-      "url": "https://github.com/Brainwires/denext/releases/download/v4.27.0/denext-aarch64-pc-windows-msvc.zip",
-      "hash": "58e1a7ec0cc4b5730ff9f278e3b05fb966c759d216ba8616072fdce617800f0d"
+      "url": "https://github.com/Brainwires/denext/releases/download/v4.28.0/denext-aarch64-pc-windows-msvc.zip",
+      "hash": "324c3bb7fb096e21ebabd3e411c857d74279903c73627716091fe2931937e69b"
     }
   },
   "bin": "denext.exe",
